@@ -1,0 +1,17 @@
+build/
+.vscode
+.DS_Store
+
+# latex stuff
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+outputs/
+proposal
+weightedstraight
+
+benchmarks.md
